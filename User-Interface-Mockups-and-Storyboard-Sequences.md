@@ -1,1 +1,3 @@
 ## Part 2
+
+![part 2 ui mockup and storyboard sequence](https://raw.githubusercontent.com/CMPUT301W21T28/trialio/main/doc/design/part2-UI_large.png "Part 2 Storyboard Sequences")
