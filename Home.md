@@ -3,7 +3,7 @@
 ## Part 2 Deliverables
  - [Product Backlog](https://github.com/CMPUT301W21T28/trialio/issues)
  - [User Interface Mockups and Storyboard Sequences]()
- - [Object-Oriented Analysis](/doc/uml/part-2-uml.png)
+ - [Object-Oriented Analysis](https://github.com/CMPUT301W21T28/trialio/wiki/Object-Oriented-Analysis)
 
 ## Part 3 Deliverables 
  - TBD
