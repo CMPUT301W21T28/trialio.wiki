@@ -41,7 +41,8 @@ git merge main            # Do this from new-feature
 Once feature is complete, push to `origin new-feature` and open a pull request on GitHub. Once the pull request is accepted, delete the feature branch on both GitHub and locally. 
 
 ```
-git branch -D new-feature
+git branch -d new-feature      # Delete the local branch 
+git remote prune origin        # Clean up any references to remote branch that no longer exist
 ``` 
 
 
