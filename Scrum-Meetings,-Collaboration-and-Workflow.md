@@ -34,8 +34,8 @@ git push origin new-feature
 Make frequent commits and pushes to remote. Continuously check for updated code from remote.
 
 ```
-git pull origin main      # May have to do this from main
-git merge main            # Do this from new-feature
+git pull origin main           # Do this from main
+git merge main                 # Do this from new-feature
 ```
 
 Once feature is complete, push to `origin new-feature` and open a pull request on GitHub. Once the pull request is accepted, delete the feature branch on both GitHub and locally. 
