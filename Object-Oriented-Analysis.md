@@ -6,4 +6,4 @@ The PNG files can be downloaded from [here](https://github.com/CMPUT301W21T28/tr
 
 ## Part 3
 
-![part 3 uml class diagram](https://github.com/CMPUT301W21T28/trialio/blob/main/doc/uml/uml-class-diagram-part3.png?raw=true "Part 3 UML")
+![part 3 uml class diagram](doc/uml/uml-class-diagram-part3.png)
