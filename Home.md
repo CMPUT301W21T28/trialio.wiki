@@ -12,4 +12,4 @@
  - Sprint Planning and Reviews are posted to the team Google Meet
 
 ## Part 4 Deliverables 
- - TBD
+ - [Object-Oriented Analysis](https://github.com/CMPUT301W21T28/trialio/wiki/Object-Oriented-Analysis)
