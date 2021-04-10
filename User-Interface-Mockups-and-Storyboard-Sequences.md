@@ -8,4 +8,4 @@
 [Directory](https://github.com/CMPUT301W21T28/trialio/tree/main/doc/design)
 
 ![part 4 ui mockup and storyboard sequence]
-(https://github.com/CMPUT301W21T28/trialio/blob/13feb5a743a9ffbe2c4302ce99cee28d929f1472/doc/design/UI%20DIAGRAM%20FINAL%20(2).png)
+(https://github.com/CMPUT301W21T28/trialio/blob/main/doc/design/UI%20DIAGRAM%20FINAL%20(2).png?raw=true)
