@@ -1,1 +1,1 @@
-User interface updated
+![Updated UI Mockup. PDF is in docs folder.](https://github.com/CMPUT301W21T28/trialio/blob/main/doc/design/UI%20DIAGRAM%20FINAL%20(2).png?raw=true)
